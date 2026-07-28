@@ -1,0 +1,1084 @@
+body {
+    margin: 0px;
+}
+
+.popup_begin {
+    background-image: url(img/begin.png);
+    width: 990px;
+    height: 800px;
+    position: absolute;
+    z-index: 35;
+}
+
+
+
+.begin_txt1 {
+    font-family: "Roboto", sans-serif;
+	font-weight: 700;
+    font-size: 35px;
+    letter-spacing: 0.03em;
+    color: #fff;
+	padding-top: 110px;
+	width: 900px;
+	margin: 0 auto;
+	line-height: 48px;
+    text-align: center;
+    text-transform: uppercase;
+    -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+.begin_txt2 {
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.001em;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+    
+}
+
+.begin_txt3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.001em;
+    line-height: 28px;
+    color: white;
+    text-align: center;
+    width: 700px;
+    font-weight: 300;
+	margin: 0 auto;
+    margin-top: 20px;
+    -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+.begin_btn {
+    max-width: 150px;
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.btn {
+    font-weight: 300;
+    cursor: pointer;
+    margin: 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    padding: 15px 30px 15px 30px;
+    font-size: 18px;
+    letter-spacing: 0.03em;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    transition: .4s;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -o-transition: .4s;
+}
+
+.blue1 {
+  background-color: #00addb;
+  color: #fff
+}
+
+.blue1:hover {
+  background-color: #009ac3;
+  color: #fff
+}
+
+
+
+.board {
+    display: none;
+    position: absolute;
+    background: url(img/room4.png) center no-repeat;
+    width: 990px;
+    height: 800px;
+}
+
+.boxes {
+    position: absolute;
+    width: 990px;
+    height: 800px;
+}
+
+.polarman {
+    top: 147px;
+    left: 116px;
+    position: relative;
+    height: 569px;
+    width: 197px;
+    /*background-color: rgba(150, 233, 53, 0.6);*/
+}
+
+/*части тела*/
+
+.part {
+    display: block;
+}
+
+.head {
+    position: absolute;
+    left: 69px;
+    height: 96px;
+    width: 59px;
+    background: url(img/head.svg) center no-repeat;
+    /*background-color: rgba(210, 123, 13, 0.8);*/
+    background-size: contain;
+    z-index: 20;
+}
+
+.bodytop {
+    position: absolute;
+    top: 85px;
+    left: 5px;
+    /*background-color: rgba(53, 157, 233, 0.6);*/
+    height: 170px;
+    width: 187px;
+}
+
+.righthand {
+    position: absolute;
+    top: 282px;
+    left: 166px;
+    /*background-color: rgba(233, 108, 53, 0.6);*/
+    height: 50px;
+    width: 35px;
+}
+
+.lefthand {
+    position: absolute;
+    top: 282px;
+    left: -3px;
+    /*background-color: rgba(233, 108, 53, 0.6);*/
+    height: 50px;
+    width: 35px;
+}
+
+.legs {
+    position: absolute;
+    top: 245px;
+    left: 35px;
+    /*background-color: rgba(136, 53, 233, 0.6);*/
+    height: 280px;
+    width: 128px;
+}
+
+.bodywhole {
+    position: absolute;
+    top: 65px;
+    height: 392px;
+    width: 197px;
+    background: url(img/body.svg) center no-repeat;
+    /*background-color: rgba(216, 216, 24, 0.3);*/
+    background-size: contain;
+    z-index: 10;
+}
+
+.feet {
+    position: absolute;
+    top: 445px;
+    left: 31px;
+    height: 124px;
+    width: 135px;
+    background: url(img/socks.svg) center no-repeat;
+    background-size: contain;
+    z-index: 14;
+}
+
+.rightfoot {
+    position: absolute;
+    top: 480px;
+    left: 122px;
+    /*background-color: rgba(244, 28, 28, 0.6);*/
+    height: 90px;
+    width: 52px;
+}
+
+.leftfoot {
+    position: absolute;
+    top: 480px;
+    left: 25px;
+    /*background-color: rgba(244, 28, 28, 0.6);*/
+    height: 90px;
+    width: 52px;
+}
+
+.pocket_big {
+    position: absolute;
+    top: 580px;
+    left: 20px;
+    background: url(img/pocket_big.svg) center no-repeat;
+    background-size: contain;
+    height: 176px;
+    width: 119px;
+    z-index: 28;
+}
+
+.pocket_small {
+    position: absolute;
+    top: 580px;
+    left: 20px;
+    background: url(img/pocket_small.svg) center no-repeat;
+    background-size: contain;
+    height: 176px;
+    width: 119px;
+    z-index: 28;
+}
+
+.backpack {
+    position: absolute;
+    top: 580px;
+    left: 20px;
+    background: url(img/pocket-free.svg) center no-repeat;
+    background-size: contain;
+    height: 176px;
+    width: 119px;
+    z-index: 27;
+}
+
+.stuff {
+    cursor: pointer;
+}
+
+
+
+/*правильный шмот*/
+
+#rope_gl, #rope_mit {
+    position: absolute;
+    top: 90px;
+    width: 35px;
+    height: 38px;
+    background: url(img/rope.svg) center no-repeat;
+}
+
+#rope_gl {
+    left: 653px;
+}
+
+#rope_mit {
+    left: 743px;
+}
+
+.rope_none {
+    display: none;
+}
+
+.hanger_tr {
+    position: absolute;
+    top: 225px;
+    width: 104px;
+    height: 45px;
+    background: url(img/hanger_tr.svg) center no-repeat;
+}
+
+.hanger {
+    position: absolute;
+    top: 225px;
+    width: 116px;
+    height: 51px;
+    background: url(img/hanger.svg) center no-repeat;
+}
+
+.hanger_1 {
+    position: absolute;
+    top: 225px;
+    width: 116px;
+    height: 51px;
+}
+
+#hanger1 {
+    left: 368px;
+}
+
+#hanger2 {
+    left: 406px;
+}
+
+#hanger3, #hanger3_1 {
+    left: 500px;
+}
+
+#hanger4 {
+    left: 539px;
+}
+
+#hanger5 {
+    left: 460px;
+}
+
+#hanger6 {
+    left: 595px;
+}
+
+#hanger7, #hanger7_1 {
+    left: 650px;
+}
+
+#hanger8, #hanger8_1 {
+    left: 710px;
+}
+
+#hanger9, #hanger9_1 {
+    left: 763px;
+}
+
+#hanger10 {
+    left: 827px;
+}
+
+#hanger11 {
+    left: 860px;
+}
+
+#hanger3_1 {
+    background: url(img/hanger3_1.svg) center no-repeat;
+}
+
+#hanger7_1 {
+    background: url(img/hanger7_1.svg) center no-repeat;
+}
+
+#hanger8_1 {
+    background: url(img/hanger8_1.svg) center no-repeat;
+}
+
+#hanger9_1 {
+    background: url(img/hanger9_1.svg) center no-repeat;
+}
+
+#balaklava {
+    position: absolute;
+    top: 77px;
+    left: 365px;
+    height: 120px;
+    width: 87px;
+    background: url(img/balaklava.svg) center no-repeat;
+    background-size: contain;
+}
+
+#shapka {
+    position: absolute;
+    top: 80px;
+    left: 464px;
+    height: 131px;
+    width: 78px;
+    background: url(img/shapka.svg) center no-repeat;
+    background-size: contain;
+}
+
+#fonarik {
+    position: absolute;
+    top: 178px;
+    left: 810px;
+    height: 22px;
+    width: 50px;
+    background: url(img/fonarik.svg) center no-repeat;
+    background-size: contain;
+    z-index: 26;
+}
+
+#raketnitsa {
+    position: absolute;
+    top: 121px;
+    left: 816px;
+    height: 39px;
+    width: 52px;
+    background: url(img/raketnitsa.svg) center no-repeat;
+    background-size: contain;
+    z-index: 26;
+}
+
+#mittens_left, #mittens_right {
+    position: absolute;
+    height: 74px;
+    width: 50px;
+}
+
+#mittens_left {
+    top: 117px;
+    left: 719px;
+    background: url(img/mittens_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#mittens_right {
+    top: 117px;
+    left: 755px;
+    background: url(img/mittens_right.svg) center no-repeat;
+    background-size: contain;
+}
+
+#gloves_left, #gloves_right {
+    position: absolute;
+    height: 73px;
+    width: 31px;
+}
+
+#gloves_left {
+    top: 117px;
+    left: 641px;
+    background: url(img/gloves_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#gloves_right {
+    top: 117px;
+    left: 672px;
+    background: url(img/gloves_right.svg) center no-repeat;
+    background-size: contain;
+}
+
+#boots_left, #boots_right {
+    position: absolute;
+    height: 120px;
+    width: 43px;
+}
+
+#boots_left {
+    top: 580px;
+    left: 590px;
+    background: url(img/boots_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#boots_right {
+    top: 580px;
+    left: 635px;
+    background: url(img/boots_right.svg) center no-repeat;
+    background-size: contain;
+}
+
+#ochki {
+    position: absolute;
+    top: 115px;
+    left: 565px;
+    height: 28px;
+    width: 62px;
+    background: url(img/ochki.svg) center no-repeat;
+    background-size: contain;
+}
+
+#kombez {
+    position: absolute;
+    top: 245px;
+    left: 780px;
+    height: 456px;
+    width: 208px;
+    background: url(img/kombez.svg) center no-repeat;
+    background-size: contain;
+}
+
+#thermotop {
+    position: absolute;
+    top: 245px;
+    left: 500px;
+    height: 217px;
+    width: 196px;
+    background: url(img/thermotop.svg) center no-repeat;
+    background-size: contain;
+}
+
+#thermolegs {
+    position: absolute;
+    top: 261px;
+    left: 358px;
+    height: 282px;
+    width: 124px;
+    background: url(img/thermolegs.svg) center no-repeat;
+    background-size: contain;
+}
+
+#fleecetop {
+    position: absolute;
+    top: 245px;
+    left: 420px;
+    height: 215px;
+    width: 197px;
+    background: url(img/fleecetop.svg) center no-repeat;
+    background-size: contain;
+}
+
+#fleecelegs {
+    position: absolute;
+    top: 263px;
+    left: 847px;
+    height: 283px;
+    width: 131px;
+    background: url(img/fleecelegs.svg) center no-repeat;
+    background-size: contain;
+}
+
+#kurtka {
+    position: absolute;
+    top: 245px;
+    left: 550px;
+    height: 237px;
+    width: 211px;
+    background: url(img/kurtka1.svg) center no-repeat;
+    background-size: contain;
+}
+
+
+/*неправильный шмот*/
+
+#snegostupy_left, #snegostupy_right {
+    position: absolute;
+    height: 86px;
+    width: 64px;
+}
+    
+#snegostupy_left {
+    top: 620px;
+    left: 695px;
+    background: url(img/snegostupy_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#snegostupy_right {
+    top: 620px;
+    left: 750px;
+    background: url(img/snegostupy_right.svg) center no-repeat;
+    background-size: contain;
+}
+
+#furboots_left, #furboots_right {
+    position: absolute;
+    height: 132px;
+    width: 54px;
+    z-index: 16;
+}
+    
+#furboots_left {
+    top: 570px;
+    left: 460px;
+    background: url(img/furboots_left.svg) center no-repeat;
+    background-size: contain;
+
+}
+
+#furboots_right {
+    top: 570px;
+    left: 505px;
+    background: url(img/furboots_right.svg) center no-repeat;
+    background-size: contain;
+}
+
+#deerboots_left, #deerboots_right {
+    position: absolute;
+    height: 85px;
+    width: 50px;
+    z-index: 16;
+}
+    
+#deerboots_left {
+    top: 710px;
+    left: 620px;
+    background: url(img/deerboots_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#deerboots_right {
+    top: 710px;
+    left: 675px;
+    height: 86px;
+    width: 53px;
+    background: url(img/deerboots_right.svg) center no-repeat;
+    background-size: contain;
+}
+    
+#chuni_left, #chuni_right {
+    position: absolute;
+    height: 98px;
+    width: 45px;
+    z-index: 16;
+}
+    
+#chuni_left {
+    top: 695px;
+    left: 850px;
+    background: url(img/chuni_left.svg) center no-repeat;
+    background-size: contain;
+}
+
+#chuni_right {
+    top: 695px;
+    left: 897px;
+    background: url(img/chuni_right.svg) center no-repeat;
+    background-size: contain;
+}
+    
+#garpun {
+    position: absolute;
+    top: 360px;
+    left: 343px;
+    height: 340px;
+    width: 110px;
+    background: url(img/garpun3.svg) center no-repeat;
+    background-size: contain;
+}
+
+#kuhlyanka {
+    position: absolute;
+    top: 235px;
+    left: 710px;
+    height: 367px;
+    width: 228px;
+    background: url(img/kuhlyanka.svg) center no-repeat;
+    background-size: contain;
+}
+
+#maska {
+    position: absolute;
+    top: 78px;
+    left: 878px;
+    height: 105px;
+    width: 88px;
+    background: url(img/maska.svg) center no-repeat;
+    background-size: contain;
+}
+
+#palatka {
+    position: absolute;
+    top: 240px;
+    left: 655px;
+    height: 375px;
+    width: 214px;
+    background: url(img/palatka.svg) center no-repeat;
+    background-size: contain;
+}
+
+#shkura {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    height: 307px;
+    width: 294px;
+    background: url(img/shkura.svg) center no-repeat;
+    background-size: contain;
+}
+
+#raincoat {
+    position: absolute;
+    top: 237px;
+    left: 600px;
+    height: 263px;
+    width: 208px;
+    background: url(img/raincoat.svg) center no-repeat;
+    background-size: contain;
+}
+
+#skirt {
+    position: absolute;
+    top: 261px;
+    left: 380px;
+    height: 178px;
+    width: 156px;
+    background: url(img/skirt.svg) center no-repeat;
+    background-size: contain;
+}
+
+#shirt {
+    position: absolute;
+    top: 245px;
+    left: 465px;
+    height: 215px;
+    width: 186px;
+    background: url(img/shirt.png) center no-repeat;
+    background-size: contain;
+}
+
+
+/*вещи в шкафу*/
+
+.shkaf {
+    z-index: auto !important;
+}
+
+
+/*надетое положение*/
+
+.balakhome {
+    z-index: 21 !important;
+    top: 145px !important;
+    left: 171px !important;
+}
+
+.ochkihome {
+    z-index: 22 !important;
+    top: 176px !important;
+    left: 183px !important;
+}
+
+.shapkahome {
+    z-index: 25 !important;
+    top: 145px !important;
+    left: 174px !important;
+}
+
+.thermotophome {
+    z-index: 13 !important;
+    top: 219px !important;
+    left: 117px !important;
+}
+
+.thermolegshome {
+    z-index: 12 !important;
+    top: 387px !important;
+    left: 153px !important;
+}
+
+.fleecetophome {
+    z-index: 17 !important;
+    top: 220px !important;
+    left: 116px !important;
+}
+
+.fleecelegshome {
+    z-index: 16 !important;
+    top: 385px !important;
+    left: 150px !important;
+}
+
+.kombezhome {
+    z-index: 19 !important;
+    top: 215px !important;
+    left: 110px !important;
+}
+
+.kurtkahome {
+    z-index: 24 !important;
+    top: 215px !important;
+    left: 108px !important;
+}
+
+.bootsrighthome {
+    z-index: 15 !important;
+    top: 600px !important;
+    left: 240px !important;
+}
+
+.bootslefthome {
+    z-index: 15 !important;
+    top: 600px !important;
+    left: 146px !important;
+}
+
+.mittensrighthome {
+    z-index: 25 !important;
+    top: 411px !important;
+    left: 272px !important;
+}
+
+.mittenslefthome {
+    z-index: 25 !important;
+    top: 413px !important;
+    left: 107px !important;
+}
+
+.glovesrighthome {
+    z-index: 18 !important;
+    top: 403px !important;
+    left: 283px !important;
+}
+
+.gloveslefthome {
+    z-index: 18 !important;
+    top: 402px !important;
+    left: 115px !important;
+}
+
+
+/*попапы для шмота*/
+
+.popup {
+    width: 840px;
+    height: 400px;
+    background: #f1f1f1;
+    margin: 30px;
+    top: -400px;
+    left: 45px;
+    position: relative;
+    display: none;
+    z-index: 34;
+}
+
+.popup_table {
+    display: table;
+    width: 780px;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+.col_img {
+    display: table-cell;
+    width: 250px;
+    padding-left: 60px;
+    vertical-align: middle;
+}
+
+.col_txt {
+    width: 400px;
+    height: 400px;
+    text-align: left;
+    vertical-align: top;
+    padding-right: 20px;
+    padding-top: 130px;
+    padding-left: 30px;
+}
+
+.deerboots_popup .col_txt {
+    padding-top: 210px;
+}
+
+.ochki_popup .col_txt {
+    padding-top: 210px;
+}
+
+.kombez_popup .col_txt {
+    padding-top: 110px;
+}
+
+.raketnitsa_popup .col_txt {
+    padding-top: 210px;
+}
+
+.garpun_popup .col_txt {
+    padding-top: 210px;
+}
+
+.fonarik_popup .col_txt {
+    padding-top: 210px;
+}
+
+.shapka_popup .col_txt {
+    padding-top: 210px;
+}
+
+.long_popup .col_img {
+    width: 230px;
+    padding-left: 30px;
+    vertical-align: middle;
+}
+
+.long_popup_2 .col_img {
+    padding-left: 50px;
+}
+
+
+.long_popup .col_txt {
+    width: 450px;
+    padding-left: 0px;
+}
+
+
+.col_img img {
+    width: 230px;
+    height: auto;
+    max-height: 330px;
+}
+
+.long_popup .col_img img {
+    width: 250px;
+    max-height: 330px;
+}
+
+.popup_txt {
+    line-height: 1.4em;
+    font-family: 'Roboto', sans-serif;
+    font-size: 17px;
+    color: #262626;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+.popup_txt2 {
+    margin-bottom: 10px;
+	line-height: 1.4em;
+    font-family: 'Roboto', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #262626;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+
+/*попап конец*/
+
+.popup_end {
+    display: none;
+    background-image: url(img/end.png);
+    width: 990px;
+    height: 800px;
+    position: absolute;
+    z-index: 33;
+}
+
+.end_text1 {
+    margin: auto;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 42px;
+    color: white;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 200px;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+.end_text2 {
+    margin: auto;
+    font-family: 'Roboto', sans-serif;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    width: 700px;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+.end_text4 {
+    margin: auto;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.001em;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+.close_btn {
+    margin-left: 780px;
+    margin-top: 30px;
+    position: absolute;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    transition: .2s;
+    -webkit-transition: .2s;
+    -moz-transition: .2s;
+    -o-transition: .2s;
+}
+
+.close_btn:hover {
+   opacity: 0.6; 
+}
+
+
+/*кнопки шэра*/
+
+.share {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: auto;
+    top: 360px;
+}
+
+.vk_button {
+    margin: auto;
+    margin-right: 10px;
+    width: 37px;
+    height: 37px;
+	transition: all 0.5s ease;
+	cursor: pointer;
+	display: inline-block;
+}
+
+.vk_share {
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.vk_button:hover .ci {
+    fill: #48729E;
+    transition: all 0.5s ease;
+}
+
+.vk_button:hover .vk {
+    fill: white;
+    transition: all 0.5s ease;
+}
+
+
+.tw_button {
+    margin: auto;
+    width: 37px;
+    height: 37px;
+    margin-top: 20px;
+    margin-right: 10px;
+    transition: all 0.5s ease;
+	cursor: pointer;
+	display: inline-block;
+}
+
+.tw_button:hover .ci {
+    fill: #00ACED;
+    transition: all 0.5s ease;
+}
+
+.tw_button:hover .tw {
+    fill: white;
+    transition: all 0.5s ease;
+}
+
+.fb_button {
+    margin: auto;
+    width: 39px;
+    height: 39px;
+    margin-top: 20px;
+    margin-right: 10px;
+    transition: all 0.5s ease;
+	cursor: pointer;
+	display: inline-block;
+}
+
+.fb_button:hover .ci {
+    fill: #3C5A98;
+    transition: all 0.5s ease;
+}
+
+.fb_button:hover .f {
+    fill: white;
+    transition: all 0.5s ease;
+}
+
+
+.ok_button {
+    margin: auto;
+    width: 39px;
+    height: 39px;
+    margin-top: 20px;
+    transition: all 0.5s ease;
+	cursor: pointer;
+	display: inline-block;
+}
+
+.ok_button:hover .ci {
+    fill: #E27E35;
+    transition: all 0.5s ease;
+}
+
+.ok_button:hover .ok {
+    fill: white;
+    transition: all 0.5s ease;
+}

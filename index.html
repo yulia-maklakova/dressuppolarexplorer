@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Одеть полярника</title>
+        <link rel="stylesheet" href="main.css">
+        <script type="text/javascript" src="http://vk.com/js/api/share.js?90" charset="windows-1251"></script>
+        <link href='https://fonts.googleapis.com/css?family=Roboto:400,700,300&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css'>
+        <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+        <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js">                  </script>
+        <script src="script.js"></script>
+        <meta charset="UTF-8"/>
+    </head>
+    
+    <body>
+    
+    <div class="popup_begin">
+          
+            <div class="begin_txt1">Одеть полярника</div>
+            <div class="begin_txt3">Главный враг, с которым можно встретиться в Заполярье, – жуткий, пронизывающий до костей холод. В течение нескольких веков экипировка полярников, покорявших и изучавших Арктику, менялась неоднократно: тяжёлые, массивные шубы и меховые сапоги, призванные оберегать </br>от мороза и ветра, постепенно были заменены лёгкими и прочными материалами, ничуть не уступающими естественным утеплителям.
+            <div class="begin_txt2">Предлагаем вам покопаться в шкафу современного полярника </br>и нарядить его в морозный поход!</div>
+            </div>
+            <div class="begin_btn">
+			     <a class="btn blue1">Играть</a>
+			 </div>
+          
+        </div>
+    <div class="board">
+        
+            <div class="polarman">
+                <div class="part bodytop"></div>
+                <div class="part head"></div>
+                <div class="hands">
+                    <div class="part righthand"></div>
+                    <div class="part lefthand"></div>
+                </div>
+                <div class="part legs"></div>
+                <div class="part bodywhole"></div>
+                <div class="feet"></div>
+                    <div class="part rightfoot"></div>
+                    <div class="part leftfoot"></div>
+            </div>
+            
+            <div class="allstuff">
+                            
+                <div class="backpack"></div>
+                <div class="pocket_big"></div>
+                <div class="pocket_small"></div>
+                <div class="stuff headok" id="balaklava"></div>
+                <div class="stuff headok" id="shapka"></div>
+                <div class="stuff bodywholeok backpackok" id="fonarik"></div>
+                <div class="stuff bodywholeok backpackok" id="raketnitsa"></div>
+                <div id="rope_gl"></div>
+                <div id="rope_mit"></div>
+                <div class="stuff lefthandok" id="gloves_left"></div>
+                <div class="stuff righthandok" id="gloves_right"></div>
+                
+                <div class="stuff lefthandok mittens" id="mittens_left"></div>
+                <div class="stuff righthandok mittens" id="mittens_right"></div>
+                <div class="stuff leftfootok" id="boots_left"></div>
+                <div class="stuff rightfootok" id="boots_right"></div>
+                <div class="stuff headok" id="ochki"></div>
+                
+                <div class="stuff legsok" id="thermolegs"></div>
+                <div class="hanger_tr" id="hanger1"></div>
+                
+                <div class="hanger_tr" id="hanger2"></div>
+                <div class="stuff legsok" id="skirt"></div>
+                
+                <div class="hanger" id="hanger5"></div>
+                <div class="stuff bodytopok" id="fleecetop"></div>
+                  
+                <div class="hanger" id="hanger3"></div>
+                <div class="stuff bodytopok" id="shirt"></div>
+                <div class="hanger" id="hanger3_1"></div>
+                
+                <div class="hanger" id="hanger4"></div>
+                <div class="stuff bodytopok" id="thermotop"></div>
+                
+                <div class="hanger" id="hanger6"></div>
+                <div class="stuff bodytopok" id="kurtka"></div>
+                
+                <div class="hanger" id="hanger7"></div>
+                <div class="stuff bodywholeok" id="raincoat"></div>
+                <div class="hanger_1" id="hanger7_1"></div>
+                
+                <div class="hanger" id="hanger8"></div>
+                <div class="stuff bodywholeok" id="palatka"></div>
+                <div class="hanger_1" id="hanger8_1"></div>
+                
+                <div class="hanger" id="hanger9"></div>
+                <div class="stuff bodywholeok" id="kuhlyanka"></div>
+                <div class="hanger_1" id="hanger9_1"></div>
+                
+                <div class="hanger" id="hanger10"></div>
+                <div class="stuff bodywholeok" id="kombez"></div>
+                
+                <div class="stuff legsok" id="fleecelegs"></div>
+                <div class="hanger_tr" id="hanger11"></div>
+                
+                <div class="stuff leftfootok" id="snegostupy_left"></div>
+                <div class="stuff rightfootok" id="snegostupy_right"></div>
+                <div class="stuff leftfootok" id="furboots_left"></div>
+                <div class="stuff rightfootok" id="furboots_right"></div>
+                <div class="stuff leftfootok" id="deerboots_left"></div>
+                <div class="stuff rightfootok" id="deerboots_right"></div> 
+                <div class="stuff leftfootok" id="chuni_left"></div>
+                <div class="stuff rightfootok" id="chuni_right"></div>
+                <div class="stuff bodywholeok" id="shkura"></div>
+                <div class="stuff bodywholeok" id="garpun"></div>
+                <div class="stuff headok" id="maska"></div>
+                
+            </div>
+            
+          
+             <div class="popups">
+                
+                <div class="popup balaklava_popup middle_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/balaklava.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Балаклава</div>
+                            <div class="popup_txt">Балаклава – незаменимый элемент экипировки, чтобы защитить лицо, уши, голову и лоб от ветра и морозов!<br/></div>
+                         </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+                
+                <div class="popup shapka_popup middle_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/shapka.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Шапка</div>
+                            <div class="popup_txt">Без шапки никуда! Всё правильно!<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+                
+                
+                <div class="popup fonarik_popup middle_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/fonarik2.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Фонарик</div>
+                            <div class="popup_txt">Да, возьмём и фонарик на всякий случай.<br/></div>
+                         </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                
+                <div class="popup raketnitsa_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/raketnitsa.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Ракетница</div>
+                            <div class="popup_txt">Совершенно верно! Ракетница полярнику необходима. Заблудившись, наш полярник сможет подать сигнал товарищам.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+
+                <div class="popup mittens_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/mittens.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Варежки</div>
+                            <div class="popup_txt">Иногда одних перчаток мало, а пальцам, <br/>как известно, теплее вместе. Обязательно возьмите варежки во избежание <br/>обморожения рук!</div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+                
+
+                <div class="popup boots_popup middle_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/boots.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Ботинки</div>
+                            <div class="popup_txt">Высокие и лёгкие ботинки – незаменимая <br/>часть гардероба современного полярника. <br/>Ноги переставлять теперь легче и быстрее!<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+               
+                <div class="popup ochki_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/ochki.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Солнцезащитные очки</div>
+                            <div class="popup_txt">Всё правильно! Очки в Арктике – не модный аксессуар, а вещь первой необходимости, которая защищает глаза полярника от ветра, снега и солнечных лучей.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup thermo_popup long_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/thermo.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Термобелье</div>
+                            <div class="popup_txt">Полярник вам будет очень благодарен за термобельё! Кстати, вы знаете, что при небольшом весе такой костюм эквивалентен двум и более слоям традиционной одежды?</div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup fleece_popup long_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/fleece.svg"/></div>
+                        <div class="col_txt"> 
+                            <div class="popup_txt2">Флисовый костюм</div>
+                            <div class="popup_txt">Флисовый костюм – настоящая палочка-выручалочка современных полярников. Флис ещё называют синтетической шерстью, так как в нём ворс составляет единое целое с основой. Если надеть <br/>его на термобельё, точно не замёрзнешь!</div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div> 
+
+                <div class="popup kurtka_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/kurtka1.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Куртка</div>
+                            <div class="popup_txt">Без куртки современному полярнику никак нельзя! Её, как и пуховый комбинезон, изготавливают из новейших мембранных, <br/>или дышащих, материалов, поэтому она обеспечивает отличную ветро- и влагозащиту, <br/>а также теплоизоляцию!<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+
+                <div class="popup kombez_popup long_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/kombez.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Комбинезон</div>
+                            <div class="popup_txt">Пуховой комбинезон – это третий слой <br/>современного полярного комплекта спецодежды. Изготавливается он по последним технологиям – <br/>из новейших мембранных материалов. В качестве наполнителя может использоваться не только пух, <br/>но и синтетические материалы, достойно конкурирующие с натуральными утеплителями <br/>и обеспечивающие надёжную термозащиту <br/>и вентиляцию.<br/></div>
+                        </div>
+                        </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/>
+                    </div>
+                </div>
+
+                <div class="popup gloves_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/gloves.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Перчатки</div>
+                            <div class="popup_txt">Перчатки – обязательный аксессуар каждого полярника, ведь никто не хочет заработать обморожение пальцев!<br/></div>
+                        </div>
+                        </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+
+
+                <div class="popup snegostupy_popup">
+                    <div class="popup_table">
+                        <div class="col_img"><img src="img/snegostupy.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Снегоступы</div>
+                            <div class="popup_txt">Снегоступы, пожалуй, самое древнее приспособление для передвижения по снегу. <br/>Как известно, чем больше площадь, тем меньше давления на снег, что позволяет человеку <br/>не проваливаться в белые зыбучие пески. Однако современные полярники экипированы более модернизированными моделями снегоступов, в которые хорошо встаёт <br/>тёплый ботинок.</div>
+                            </div>
+                        </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup furboots_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/furboots.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Кисы</div>
+                            <div class="popup_txt">Эта обувь – кисы, – конечно, имеет отношение <br/>к Арктике: она является традиционной <br/>у коренных народов Крайнего Севера (ненцев, хантов, манси), однако полярники предпочитают менее красивые, но более практичные ботинки.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup deerboots_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/deerboots.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Ботинки из оленьей кожи</div>
+                            <div class="popup_txt">Ботинки из оленьей кожи – прекрасный вариант на межсезонье, однако полярнику будет мало пользы от такой обуви.<br/></div>
+                            </div>
+                        </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup chuni_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/chuni.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Чуни</div>
+                            <div class="popup_txt">Чуни – отличный выбор для любителей <br/>держать ноги в тепле и увлечённых <br/>этническими мотивами. Может, в палатке или <br/>на базе полярники и носят чуни, но выходить <br/>в них в морозы на долгое время – плохая идея.<br/></div>
+                            </div>
+                        </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup kuhlyanka_popup long_popup_2">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/kuhlyanka.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Кухлянка</div>
+                            <div class="popup_txt">Глухая меховая куртка из шкуры оленя – кухлянка – чудесный вариант, чтобы слиться с местными оленеводами, а для полярника лучше найти верхнюю одежду попрактичнее.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup palatka_popup long_popup_2">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/palatka.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Плащ-палатка</div>
+                            <div class="popup_txt">Прекрасный выбор – но только в том случае, <br/>если вы отправляете полярника на марш-бросок, <br/>а не в научную экспедицию. Попробуйте <br/>другой вариант.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup shkura_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/shkura.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Шкура</div>
+                            <div class="popup_txt">Если вы наряжаете главного героя <br/>«Выжившего» или «Игры престолов», то вы сделали правильный выбор. Если же полярника, <br/>то попробуйте выбрать более практичные средства утепления.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup garpun_popup long_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/garpun3.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Гарпун</div>
+                            <div class="popup_txt">Д-а-а, с гарпуном вы недалеко убежите от медведя…<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup maska_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/maska.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Маска для плаванья</div>
+                            <div class="popup_txt">Эта вещица, конечно, может вам <br/>пригодиться, если вы рискнёте искупаться <br/>в освежающих водах арктических морей. <br/>Но мы бы не советовали.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup raincoat_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/raincoat.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Дождевик</div>
+                            <div class="popup_txt">От дождя и ветра нам поможет дождевик, <br/>но, к сожалению, не в условиях многочасовых переходов и работы на открытом воздухе. Давайте оденем полярника в более тёплую <br/>и надёжную одежду?<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup skirt_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/skirt.svg"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Юбка</div>
+                            <div class="popup_txt">Ой, кажется, вы промахнулись… Какая юбка?! <br/>Он же себе всё застудит!<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+                <div class="popup shirt_popup">
+                    <div class="popup_table">
+                    <div class="col_img"><img src="img/shirt.png"/></div>
+                        <div class="col_txt">
+                            <div class="popup_txt2">Гавайская рубашка</div>
+                            <div class="popup_txt">Рубашка отлично подойдёт для прогулки <br/>по тёплым странам, но в арктическом походе, <br/>к сожалению, от неё пользы мало.<br/></div>
+                        </div>
+                    </div>
+                    <div class="close_btn"><img src="img/close_btn.svg"/></div>
+                </div>
+
+               
+            </div>
+        
+        </div> 
+
+    <div class="popup_end">
+            
+            <div class="end_text1">ПОЗДРАВЛЯЕМ!</div>
+                 <div class="end_text2">Наш полярник вам очень благодарен, теперь</br>ему будет тепло и уютно, и даже сильный</br>ветер не испортит рабочий настрой!</br>Ждём от него новых открытий!</div>
+            </div>
+            
+    </body>
+</html>
